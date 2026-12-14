@@ -20,4 +20,4 @@ El proyecto aborda la gestión de reportes de fallas de infraestructura (luminar
 * **Rama de integración:** `rec-integracion`
 * **Rama principal:** `main`
 * **Tablero Trello:** https://trello.com/b/lqsikfi4/recvazquezyahir
-* **Pull Request (revisión):** [Pegar enlace del PR 1]
+* **Pull Request (revisión):** https://github.com/YahirVaz07/REC_Vazquez_Yahir/pull/1
