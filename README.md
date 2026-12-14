@@ -1,23 +1,22 @@
-# Recuperación - Fundamentos de Ingeniería de Software
+# Atención de incidencias de infraestructura
 
-## Datos del Estudiante
-* **Nombre:** Yahir Alejandro Vázquez Maciel
-* **Caso práctico asignado:** Atención de incidencias de infraestructura
-* **Unidades asignadas:** U1, U2 y U3
-* **Compañero revisor:** Cristian Emmanuel Lozano Andrade
+## 1. Contexto y objetivo
+El proyecto aborda la gestión de reportes de fallas de infraestructura (luminarias, mobiliario y sanitarios). El objetivo de la solución propuesta es sustituir los reportes informales por un sistema centralizado que valide duplicados abiertos, permita asignar responsables y prioridades, y exija confirmación explícita del coordinador antes del cierre definitivo.
 
-## Descripción del Caso
-El proyecto aborda la gestión de reportes de fallas de infraestructura (luminarias, mobiliario y sanitarios). El sistema propuesto sustituye los reportes informales por un registro centralizado que valida duplicados abiertos, permite asignar responsables y prioridades, y exige confirmación explícita del coordinador antes del cierre definitivo.
+## 2. Autor y unidades asignadas
+- Nombre: Yahir Alejandro Vázquez Maciel
+- Unidades: U1, U2 y U3
 
-## Estructura del Repositorio
-* `README.md`: Información general del proyecto de recuperación y enlaces de evidencia.
-* `docs/Recuperacion.pdf`: Documento técnico completo con el desarrollo de las unidades U1, U2 y U3.
-* `docs/diagramas/U2_ASIS.drawio`: Diagrama editable del proceso actual (AS-IS).
-* `docs/diagramas/U2_TOBE.drawio`: Diagrama editable del proceso mejorado (TO-BE).
+## 3. Evidencias
+- [Recuperación](docs/Recuperacion.pdf)
+- [Diagrama AS-IS (U2)](docs/diagramas/U2_ASIS.drawio)
+- [Diagrama TO-BE (U2)](docs/diagramas/U2_TOBE.drawio)
 
-## Flujo de Trabajo y Enlaces
-* **Rama personal:** `rec-vazquez-yahir`
-* **Rama de integración:** `rec-integracion`
-* **Rama principal:** `main`
-* **Tablero Trello:** https://trello.com/b/lqsikfi4/recvazquezyahir
-* **Pull Request (revisión):** https://github.com/YahirVaz07/REC_Vazquez_Yahir/pull/1
+## 4. Seguimiento
+- Trello: https://trello.com/b/lqsikfi4/recvazquezyahir
+- Rama de integración: rec-integracion
+- Rama personal: rec-vazquez-yahir
+- PR personal: https://github.com/YahirVaz07/REC_Vazquez_Yahir/pull/1
+
+## 5. Estado y pendientes
+Se completó la documentación técnica de las unidades U1, U2 y U3, los diagramas editables en formato .drawio, el tablero público de Trello y la integración de ramas mediante Pull Requests aprobados hacia la rama main. Sin pendientes.
